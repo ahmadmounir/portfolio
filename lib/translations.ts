@@ -70,6 +70,10 @@ export const translations = {
         buildOurselves: {
           title: "Lets Build Ourselves",
           description: "Lets Build Ourselves is a charity platform developed with React and Next.js, integrated with Supabase for data management. I built the full website and the backend admin panel, enabling mosque management, content publishing, and real-time statistics tracking."
+        },
+        hafiz: {
+          title: "Hafiz Platform",
+          description: "A smart digital platform that organizes Quran memorization and review for students with a beautiful motivational and statistical system, designed for ease of use for users worldwide."
         }
       }
     },
@@ -211,6 +215,10 @@ export const translations = {
         buildOurselves: {
           title: "فلنبن أنفسنا",
           description: "لنبنِ أنفسنا منصة خيرية طُوّرت باستخدام React وNext.js، ومتكاملة مع Supabase لإدارة البيانات. قمتُ ببناء الموقع الإلكتروني بالكامل ولوحة الإدارة الخلفية، مما يُتيح إدارة المساجد، ونشر المحتوى، وتتبع الإحصائيات بشكل فوري."
+        },
+        hafiz: {
+          title: "منصة الحافظ",
+          description: "منصة الكترونية ذكية تقوم بتنظيم الحفظ والمراجعة للطلاب مع نظام تحفيزي واحصائي جميل وسهوله الاستخدام لجميع المستخدمين حول العالم"
         }
       }
     },
@@ -353,6 +361,10 @@ export const translations = {
           title: "Kendimizi İnşa Edelim",
           description: "Lets Build Ourselves, React ve Next.js ile geliştirilmiş, veri yönetimi için Supabase ile entegre edilmiş bir yardım kuruluşu platformudur. Web sitesinin tamamını ve arka uç yönetici panelini ben oluşturdum; cami yönetimi, içerik yayınlama ve gerçek zamanlı istatistik takibini mümkün kıldım."
         },
+        hafiz: {
+          title: "Hafiz Platformu",
+          description: "Öğrenciler için Kuran ezberleme ve tekrarını düzenleyen, güzel bir motivasyon ve istatistik sistemiyle dünya çapındaki kullanıcılar için kullanım kolaylığı sağlayan akıllı bir dijital platform."
+        }
       }
     },
     experience: {

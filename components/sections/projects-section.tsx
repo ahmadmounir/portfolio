@@ -11,6 +11,7 @@ import waslaImg from "@/public/projects/waslatech.png"
 import bazaratImg from "@/public/projects/bazarat.png"
 import wasla2Img from "@/public/projects/wasla2.png"
 import builOurselvesImg from "@/public/projects/buildourselves.png"
+import hafiz from "@/public/projects/hafiz.png"
 
 export function ProjectsSection() {
   const { t } = useLanguage()
@@ -19,6 +20,15 @@ export function ProjectsSection() {
 
   // Get project data with translations
   const projects = [
+    {
+      key: 'hafiz',
+      title: t.projects.items.hafiz.title,
+      description: t.projects.items.hafiz.description,
+      image: hafiz,
+      tags: ["React & Vite", ".NET", "MySQL", "Supabase", "Mobile Friendly"],
+      demo: "https://hafiz.pluto4host.com/",
+      gradient: "from-teal-500 to-green-500",
+    },
     {
       key: 'buildOurselves',
       title: t.projects.items.buildOurselves.title,

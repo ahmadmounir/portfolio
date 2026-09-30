@@ -12,6 +12,9 @@ import bazaratImg from "@/public/projects/bazarat.png"
 import wasla2Img from "@/public/projects/wasla2.png"
 import builOurselvesImg from "@/public/projects/buildourselves.png"
 import hafiz from "@/public/projects/hafiz.png"
+import alsarhImg from "@/public/projects/alsarh.png"
+import eczaisImg from "@/public/projects/eczais.png"
+import uqabImg from "@/public/projects/uqab.png"
 
 export function ProjectsSection() {
   const { t } = useLanguage()
@@ -20,6 +23,33 @@ export function ProjectsSection() {
 
   // Get project data with translations
   const projects = [
+    {
+      key: 'uqab',
+      title: t.projects.items.uqab.title,
+      description: t.projects.items.uqab.description,
+      image: uqabImg,
+      tags: ["React & Vite", "Networking", "MAVLink", "Ground Station"],
+      demo: "https://uqab.netlify.app/",
+      gradient: "from-emerald-500 to-teal-500",
+    },
+    {
+      key: 'eczais',
+      title: t.projects.items.eczais.title,
+      description: t.projects.items.eczais.description,
+      image: eczaisImg,
+      tags: ["React & Vite", "System Architecture", "CMS", "C# Razor"],
+      demo: "https://eczais.com/",
+      gradient: "from-green-500 to-emerald-500",
+    },
+    {
+      key: 'alsarh',
+      title: t.projects.items.alsarh.title,
+      description: t.projects.items.alsarh.description,
+      image: alsarhImg,
+      tags: ["React & Vite", "System Architecture", "CMS", "C# Razor"],
+      demo: "https://visa.alsarh.com.sa/",
+      gradient: "from-teal-500 to-green-500",
+    },
     {
       key: 'hafiz',
       title: t.projects.items.hafiz.title,
@@ -160,7 +190,7 @@ export function ProjectsSection() {
                       {t.projects.buttons.code}
                     </a>
                   </Button>)}
-                  <Button
+                  {project.demo && (<Button
                     asChild
                     size="sm"
                     className={`gap-2 bg-gradient-to-r ${project.gradient} hover:opacity-90 border-0 shadow-lg`}
@@ -169,7 +199,7 @@ export function ProjectsSection() {
                       <ExternalLink className="h-4 w-4" />
                       {t.projects.buttons.demo}
                     </a>
-                  </Button>
+                  </Button>)}
                 </div>
               </div>
             </Card>

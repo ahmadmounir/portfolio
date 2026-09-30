@@ -20,7 +20,7 @@ export const translations = {
         tech1: ".NET",
         middle: "backend architecture and modern",
         tech2: "React/Next.js", 
-        end: "frontends. 2+ years of experience building enterprise-level applications with clean code and scalable design."
+        end: "frontends. 4+ years of experience building enterprise-level applications with clean code and scalable design."
       },
       cta: "Get In Touch",
       viewWork: "View My Work",
@@ -28,7 +28,7 @@ export const translations = {
     about: {
       title: "About Me",
       content: [
-        "I'm a passionate Computer Engineering student with over 2 years of professional experience in backend development. My expertise lies in building robust, scalable systems using .NET and C#.",
+        "I'm a passionate Computer Engineering student with over 4 years of professional experience in backend development. My expertise lies in building robust, scalable systems using .NET and C#.",
         "Recently, I've expanded my skill set to include modern frontend technologies like React and Next.js, allowing me to create full-stack solutions. I'm particularly interested in AI integration and building scalable architectures that solve real-world problems.",
         "I'm also deeply passionate about teaching. With over three years of experience, I’ve taught students of different ages and backgrounds in both academic subjects and programming. Beyond technology, I also serve as a Quran tutor, leading memorization circles and helping build a promising, value-driven generation. This blend of engineering and teaching allows me to not only develop systems but also inspire and empower people.",
       ],
@@ -74,6 +74,18 @@ export const translations = {
         hafiz: {
           title: "Hafiz Platform",
           description: "A smart digital platform that organizes Quran memorization and review for students with a beautiful motivational and statistical system, designed for ease of use for users worldwide."
+        },
+        alsarh: {
+          title: "Alsarh Visa Platform",
+          description: "A visa services platform where I worked as a Front-End Developer, building the entire UI from the public landing page to the applicant portal. I helped shape the system architecture, built the interface with React and Vite, and integrated it with a CMS and C# Razor."
+        },
+        eczais: {
+          title: "Eczaiş Pharmacy Jobs",
+          description: "A job platform that connects verified pharmacies with pharmacy professionals for flexible shifts. As a Front-End Developer I built the UI from the landing page to the portal system with React and Vite, contributed to the system architecture, and worked with a CMS and C# Razor."
+        },
+        uqab: {
+          title: "UQAB Drone Ground Station",
+          description: "I worked as a Software and Network Engineer on the ground control station for the team's drone, handling the MAVLink telemetry link and the networking between the drone and the interface. I also built the team's professional landing page with React and Vite."
         }
       }
     },
@@ -165,7 +177,7 @@ export const translations = {
         tech1: ".NET",
         middle: "للباك إند وواجهات حديثة بـ",
         tech2: "React/Next.js",
-        end: ". أكثر من 3 سنوات من الخبرة في بناء تطبيقات مؤسسية بكود نظيف وتصميم قابل للتطوير."
+        end: ". أكثر من 4 سنوات من الخبرة في بناء تطبيقات مؤسسية بكود نظيف وتصميم قابل للتطوير."
       },
       cta: "تواصل معي",
       viewWork: "شاهد أعمالي",
@@ -173,7 +185,7 @@ export const translations = {
     about: {
       title: "نبذة عني",
       content: [
-        "أنا طالب هندسة حاسوب شغوف مع أكثر من 3 سنوات من الخبرة المهنية في تطوير الباك إند. خبرتي تكمن في بناء أنظمة قوية وقابلة للتطوير باستخدام .NET و C#.",
+        "أنا طالب هندسة حاسوب شغوف مع أكثر من 4 سنوات من الخبرة المهنية في تطوير الباك إند. خبرتي تكمن في بناء أنظمة قوية وقابلة للتطوير باستخدام .NET و C#.",
         "مؤخراً، قمت بتوسيع مهاراتي لتشمل تقنيات الفرونت إند الحديثة مثل React و Next.js، مما يسمح لي بإنشاء حلول متكاملة. أنا مهتم بشكل خاص بدمج الذكاء الاصطناعي وبناء بنى قابلة للتطوير تحل مشاكل حقيقية.",
         "أنا أيضًا شغوفٌ جدًا بالتدريس. بخبرة تزيد عن ثلاث سنوات، درّستُ طلابًا من مختلف الأعمار والخلفيات في المواد الأكاديمية والبرمجة. بالإضافة إلى التكنولوجيا، أعمل أيضًا كمُدرّسٍ للقرآن الكريم، حيث أقود حلقات تحفيظ، وأساهم في بناء جيل واعدٍ مُلهم. هذا المزيج من الهندسة والتدريس يُمكّنني ليس فقط من تطوير الأنظمة، بل أيضًا من إلهام الناس وتمكينهم.",
       ],
@@ -219,6 +231,18 @@ export const translations = {
         hafiz: {
           title: "منصة الحافظ",
           description: "منصة الكترونية ذكية تقوم بتنظيم الحفظ والمراجعة للطلاب مع نظام تحفيزي واحصائي جميل وسهوله الاستخدام لجميع المستخدمين حول العالم"
+        },
+        alsarh: {
+          title: "منصة Alsarh للتأشيرات",
+          description: "منصة خدمات تأشيرات عملتُ فيها كمطور واجهات أمامية، حيث بنيتُ الواجهة بالكامل بدءًا من صفحة الهبوط العامة وصولًا إلى بوابة المتقدمين. ساهمتُ في تصميم بنية النظام، وبنيتُ الواجهة باستخدام React وVite، وربطتها مع نظام إدارة المحتوى وC# Razor."
+        },
+        eczais: {
+          title: "منصة Eczaiş لوظائف الصيدليات",
+          description: "منصة توظيف تربط الصيدليات الموثّقة بالعاملين في المجال الصيدلاني عبر فرص عمل مرنة بنظام المناوبات. عملتُ كمطور واجهات أمامية، وبنيتُ الواجهة من صفحة الهبوط حتى نظام البوابة باستخدام React وVite، وساهمتُ في تصميم بنية النظام، وعملتُ مع نظام إدارة المحتوى وC# Razor."
+        },
+        uqab: {
+          title: "محطة التحكم الأرضية لطائرة UQAB",
+          description: "عملتُ كمهندس برمجيات وشبكات على محطة التحكم الأرضية لطائرة الفريق المسيّرة، وتولّيتُ ربط القياس عن بُعد عبر MAVLink والشبكات بين الطائرة والواجهة. كما بنيتُ صفحة الهبوط الاحترافية للفريق باستخدام React وVite."
         }
       }
     },
@@ -310,7 +334,7 @@ export const translations = {
         tech1: ".NET",
         middle: "ve modern frontend için",
         tech2: "React/Next.js",
-        end: "konularında uzmanım. 3+ yıl deneyimle temiz kod ve ölçeklenebilir tasarımla kurumsal uygulamalar geliştiriyorum."
+        end: "konularında uzmanım. 4+ yıl deneyimle temiz kod ve ölçeklenebilir tasarımla kurumsal uygulamalar geliştiriyorum."
       },
       cta: "İletişime Geç",
       viewWork: "Çalışmalarımı Gör",
@@ -318,7 +342,7 @@ export const translations = {
     about: {
       title: "Hakkımda",
       content: [
-        "Backend geliştirmede 3 yıldan fazla profesyonel deneyime sahip tutkulu bir Bilgisayar Mühendisliği öğrencisiyim. Uzmanlığım .NET ve C# kullanarak sağlam, ölçeklenebilir sistemler oluşturmaktır.",
+        "Backend geliştirmede 4 yıldan fazla profesyonel deneyime sahip tutkulu bir Bilgisayar Mühendisliği öğrencisiyim. Uzmanlığım .NET ve C# kullanarak sağlam, ölçeklenebilir sistemler oluşturmaktır.",
         "Son zamanlarda, tam yığın çözümler oluşturmama olanak tanıyan React ve Next.js gibi modern frontend teknolojilerini içerecek şekilde beceri setimi genişlettim. Özellikle yapay zeka entegrasyonu ve gerçek dünya sorunlarını çözen ölçeklenebilir mimariler oluşturmakla ilgileniyorum.",
         "Öğretmenliğe de tutkuyla bağlıyım. Üç yılı aşkın deneyimimle, farklı yaş ve geçmişlerden gelen öğrencilere hem akademik konularda hem de programlama alanında ders verdim. Teknolojinin yanı sıra, bir Kuran öğretmeni olarak da hizmet veriyor, ezberleme gruplarına liderlik ediyor ve gelecek vaat eden, değer odaklı bir nesil yetiştirmeye yardımcı oluyorum. Mühendislik ve öğretmenliğin bu birleşimi, yalnızca sistemler geliştirmemi değil, aynı zamanda insanlara ilham vermemi ve onları güçlendirmemi de sağlıyor.",
       ],
@@ -364,6 +388,18 @@ export const translations = {
         hafiz: {
           title: "Hafiz Platformu",
           description: "Öğrenciler için Kuran ezberleme ve tekrarını düzenleyen, güzel bir motivasyon ve istatistik sistemiyle dünya çapındaki kullanıcılar için kullanım kolaylığı sağlayan akıllı bir dijital platform."
+        },
+        alsarh: {
+          title: "Alsarh Vize Platformu",
+          description: "Front-End Developer olarak çalıştığım bir vize hizmetleri platformu. Herkese açık açılış sayfasından başvuru sahibi portalına kadar tüm arayüzü geliştirdim. Sistem mimarisinin şekillenmesine katkıda bulundum, arayüzü React ve Vite ile oluşturdum ve bir CMS ile C# Razor ile entegre ettim."
+        },
+        eczais: {
+          title: "Eczaiş Eczane İş Platformu",
+          description: "Doğrulanmış eczaneleri esnek nöbet fırsatlarıyla eczacılık profesyonelleriyle buluşturan bir iş platformu. Front-End Developer olarak açılış sayfasından portal sistemine kadar arayüzü React ve Vite ile geliştirdim, sistem mimarisine katkıda bulundum ve bir CMS ile C# Razor ile çalıştım."
+        },
+        uqab: {
+          title: "UQAB Drone Yer İstasyonu",
+          description: "Takımın drone'u için yer kontrol istasyonunda Yazılım ve Ağ Mühendisi olarak çalıştım; MAVLink telemetri bağlantısını ve drone ile arayüz arasındaki ağ iletişimini üstlendim. Ayrıca takım için React ve Vite ile profesyonel bir açılış sayfası geliştirdim."
         }
       }
     },

@@ -2,10 +2,12 @@
 
 import { Moon, Sun, Monitor } from "lucide-react"
 import { useTheme } from "@/components/theme-provider"
+import { useLanguage } from "@/lib/language-context"
 import { Button } from "@/components/ui/button"
 
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme()
+  const { t } = useLanguage()
 
   const cycleTheme = () => {
     if (theme === "system") {
@@ -27,11 +29,7 @@ export function ThemeToggle() {
     return <Moon className="h-5 w-5" />
   }
 
-  const getLabel = () => {
-    if (theme === "system") return "System theme"
-    if (theme === "light") return "Light theme"
-    return "Dark theme"
-  }
+  const label = t.nav.theme[theme]
 
   return (
     <Button
@@ -39,10 +37,10 @@ export function ThemeToggle() {
       size="icon"
       onClick={cycleTheme}
       className="relative overflow-hidden"
-      title={getLabel()}
+      title={label}
     >
       {getIcon()}
-      <span className="sr-only">{getLabel()}</span>
+      <span className="sr-only">{label}</span>
     </Button>
   )
 }

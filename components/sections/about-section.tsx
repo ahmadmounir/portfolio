@@ -1,20 +1,23 @@
 "use client"
 
+import { Reveal } from "@/components/reveal"
 import { useLanguage } from "@/lib/language-context"
 
 export function AboutSection() {
   const { t } = useLanguage()
+  const [lead, ...rest] = t.about.content
 
   return (
-    <section id="about" className="py-20 px-4">
-      <div className="container mx-auto max-w-4xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-8 text-balance">{t.about.title}</h2>
-        <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
-          {t.about.content.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
+    <section id="about" className="section bg-card">
+      <Reveal className="wrap grid gap-8 lg:grid-cols-[1fr_2fr] lg:gap-16">
+        <h2 className="section-title">{t.about.title}</h2>
+        <div className="max-w-[66ch] space-y-5 text-lg leading-relaxed text-muted-foreground">
+          <p className="text-xl leading-relaxed text-foreground">{lead}</p>
+          {rest.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-      </div>
+      </Reveal>
     </section>
   )
 }

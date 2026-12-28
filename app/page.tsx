@@ -7,27 +7,23 @@ import { EducationSection } from "@/components/sections/education-section"
 import { InterestsSection } from "@/components/sections/interests-section"
 import { ContactSection } from "@/components/sections/contact-section"
 import { Navigation } from "@/components/navigation"
-import { AnimatedBackground } from "@/components/animated-background"
 
 export default function Home() {
   return (
-    <div className="min-h-screen relative">
-      <AnimatedBackground />
+    <div className="min-h-screen overflow-x-clip">
       <Navigation />
-      <main>
+      <main id="main">
         <HeroSection />
+        <ProjectsSection />
         <AboutSection />
         <SkillsSection />
-        <ProjectsSection />
         <ExperienceSection />
         <EducationSection />
         <InterestsSection />
         <ContactSection />
       </main>
-      <footer className="border-t border-border/50 py-8 backdrop-blur-sm">
-        <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Ahmad Munir Malak</p>
-        </div>
+      <footer className="border-t py-8">
+        <p className="wrap text-sm text-muted-foreground">© {new Date().getFullYear()} Ahmad Munir Malak</p>
       </footer>
     </div>
   )

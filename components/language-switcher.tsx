@@ -6,20 +6,20 @@ import { useLanguage } from "@/lib/language-context"
 import { Languages } from "lucide-react"
 
 const languages = [
-  { code: "en" as const, label: "English", flag: "🇬🇧" },
-  { code: "ar" as const, label: "العربية", flag: "🇸🇦" },
-  { code: "tr" as const, label: "Türkçe", flag: "🇹🇷" },
+  { code: "en" as const, label: "English" },
+  { code: "ar" as const, label: "العربية" },
+  { code: "tr" as const, label: "Türkçe" },
 ]
 
 export function LanguageSwitcher() {
-  const { language, setLanguage } = useLanguage()
+  const { language, setLanguage, t } = useLanguage()
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button variant="ghost" size="icon" className="relative">
           <Languages className="h-5 w-5" />
-          <span className="sr-only">Switch language</span>
+          <span className="sr-only">{t.nav.language}</span>
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-40">
@@ -27,9 +27,9 @@ export function LanguageSwitcher() {
           <DropdownMenuItem
             key={lang.code}
             onClick={() => setLanguage(lang.code)}
+            lang={lang.code}
             className={`cursor-pointer ${language === lang.code ? "bg-accent" : ""}`}
           >
-            <span className="mr-2">{lang.flag}</span>
             {lang.label}
           </DropdownMenuItem>
         ))}

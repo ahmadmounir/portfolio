@@ -1,79 +1,49 @@
 "use client"
 
-import { Briefcase } from "lucide-react"
+import { Reveal } from "@/components/reveal"
 import { useLanguage } from "@/lib/language-context"
 
-
+const jobs = [
+  { key: "triplenso", technologies: "Next.js, NestJS, MongoDB, LiveKit, Kotlin" },
+  { key: "freelance", technologies: "Next.js, React, TypeScript, Vite, .NET" },
+  { key: "script", technologies: "Express.js, MongoDB, Next.js, React" },
+  { key: "plutosoft", technologies: ".NET, C#, SQL Server, Vue.js" },
+] as const
 
 export function ExperienceSection() {
   const { t } = useLanguage()
-  
-  // Get experience data with translations
-  const experiences = [
-    {
-      key: 'freelance',
-      title: t.experience.items.freelance.title,
-      company: t.experience.items.freelance.company,
-      period: t.experience.items.freelance.period,
-      description: t.experience.items.freelance.description,
-      technologies: ["React", "Next.js", "TypeScript", "API Integration", "CMS Development", "Responsive Design", "Vite"],
-    },
-    {
-      key: 'script',
-      title: t.experience.items.script.title,
-      company: t.experience.items.script.company,
-      period: t.experience.items.script.period,
-      duration: t.experience.items.script.duration,
-      description: t.experience.items.script.description,
-      technologies: ["React", "Next.js", "TypeScript", "API Integration", "Authentication", "Express.js", "MongoDB"],
-    },
-    {
-      key: 'plutosoft',
-      title: t.experience.items.plutosoft.title,
-      company: t.experience.items.plutosoft.company,
-      period: t.experience.items.plutosoft.period,
-      duration: t.experience.items.plutosoft.duration,
-      description: t.experience.items.plutosoft.description,
-      technologies: [".NET", "C#", "Vue.js", "SQL", "Web Development", "Enterprise Architecture", "Chrome Extensions", "Team Collaboration"],
-    },
-  ]
 
   return (
-    <section id="experience" className="py-20 px-4 bg-card/30">
-      <div className="container mx-auto max-w-4xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-balance">{t.experience.title}</h2>
-        <div className="space-y-12">
-          {experiences.map((exp, index) => (
-            <div key={exp.key} className="relative pl-8 border-l-2 border-primary/30">
-              <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary" />
-              <div className="space-y-3">
-                <div className="flex flex-wrap items-baseline gap-2">
-                  <h3 className="text-xl font-semibold">{exp.title}</h3>
-                  <span className="text-primary">→</span>
-                  <span className="text-muted-foreground">{exp.company}</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <Briefcase className="h-4 w-4" />
-                  <span>{exp.period}</span>
-                  {exp.duration && (
-                    <>
-                      <span>•</span>
-                      <span>{exp.duration}</span>
-                    </>
-                  )}
-                </div>
-                <p className="text-muted-foreground leading-relaxed text-pretty">{exp.description}</p>
-                <div className="flex flex-wrap gap-2 pt-2">
-                  {exp.technologies.map((tech) => (
-                    <span key={tech} className="px-2 py-1 bg-secondary text-secondary-foreground rounded text-xs">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
+    <section id="experience" className="section border-t">
+      <div className="wrap grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+        <Reveal>
+          <h2 className="section-title">{t.experience.title}</h2>
+        </Reveal>
+        <ol className="space-y-12 border-s ps-7 sm:ps-9">
+          {jobs.map(({ key, technologies }) => {
+            const job = t.experience.items[key]
+            return (
+              <li key={key}>
+                <Reveal className="relative">
+                  <span
+                    aria-hidden
+                    className="absolute -start-7 top-2 h-3 w-3 -translate-x-1/2 rounded-full bg-primary ring-4 ring-background rtl:translate-x-1/2 sm:-start-9"
+                  />
+                  <p className="text-sm text-muted-foreground">
+                    {job.period}
+                    {job.duration && ` (${job.duration})`}
+                  </p>
+                  <h3 className="mt-1 text-xl font-semibold">{job.title}</h3>
+                  <p className="font-medium text-primary">{job.company}</p>
+                  <p className="mt-3 max-w-[66ch] leading-relaxed text-muted-foreground">{job.description}</p>
+                  <p dir="ltr" className="mt-3 text-sm rtl:text-right">
+                    {technologies}
+                  </p>
+                </Reveal>
+              </li>
+            )
+          })}
+        </ol>
       </div>
     </section>
   )

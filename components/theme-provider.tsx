@@ -50,26 +50,21 @@ export function ThemeProvider({
   const [theme, setTheme] = React.useState<Theme>(defaultTheme)
 
   React.useEffect(() => {
-    const stored = localStorage.getItem(storageKey) as Theme | null
-    const initialTheme = stored || defaultTheme
-    
-    setTheme(initialTheme)
-    applyTheme(initialTheme)
-
-    // Listen for system theme changes
-    const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)")
-    const handleChange = () => {
-      if (theme === "system") {
-        applyTheme("system")
-      }
-    }
-
-    mediaQuery.addEventListener("change", handleChange)
-    return () => mediaQuery.removeEventListener("change", handleChange)
+    setTheme((localStorage.getItem(storageKey) as Theme | null) || defaultTheme)
   }, [defaultTheme, storageKey])
 
+  // Follow the system while "system" is selected. The head script already themed the first paint.
+  const firstRender = React.useRef(true)
   React.useEffect(() => {
-    applyTheme(theme)
+    if (firstRender.current) firstRender.current = false
+    else applyTheme(theme)
+
+    const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)")
+    const handleChange = () => {
+      if (theme === "system") applyTheme("system")
+    }
+    mediaQuery.addEventListener("change", handleChange)
+    return () => mediaQuery.removeEventListener("change", handleChange)
   }, [theme])
 
   const value = {
